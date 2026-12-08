@@ -1,0 +1,516 @@
+fileFormatVersion: 2
+guid: 2611bf4efbb35efbb03246596473d2a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 100000
+    second: Vigia_0_0
+  - first:
+      213: 100001
+    second: Vigia_0_1
+  - first:
+      213: 100002
+    second: Vigia_0_2
+  - first:
+      213: 100003
+    second: Vigia_0_3
+  - first:
+      213: 100004
+    second: Vigia_1_0
+  - first:
+      213: 100005
+    second: Vigia_1_1
+  - first:
+      213: 100006
+    second: Vigia_1_2
+  - first:
+      213: 100007
+    second: Vigia_1_3
+  - first:
+      213: 100008
+    second: Vigia_2_0
+  - first:
+      213: 100009
+    second: Vigia_2_1
+  - first:
+      213: 100010
+    second: Vigia_2_2
+  - first:
+      213: 100011
+    second: Vigia_2_3
+  - first:
+      213: 100012
+    second: Vigia_3_0
+  - first:
+      213: 100013
+    second: Vigia_3_1
+  - first:
+      213: 100014
+    second: Vigia_3_2
+  - first:
+      213: 100015
+    second: Vigia_3_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vigia_0_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 976
+        width: 224
+        height: 228
+      alignment: 9
+      pivot: {x: 0.4955357, y: 0.0263158}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499a2087b9ff591599e400a93d3e8694
+      internalID: 100000
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_0_1
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 976
+        width: 218
+        height: 227
+      alignment: 9
+      pivot: {x: 0.5045872, y: 0.0264317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b115159c1f3f5b3f908b362ead1c7cc0
+      internalID: 100001
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_0_2
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 976
+        width: 216
+        height: 227
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.0264317}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8068d3b3cfe750cba87c54d52b12bc6f
+      internalID: 100002
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_0_3
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 976
+        width: 244
+        height: 197
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.0304569}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55953edcd9259da8128b8a9dbb64aa3
+      internalID: 100003
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_1_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 668
+        width: 150
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.0250000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3351ba7cbb79540289b7ce5fa9a4433a
+      internalID: 100004
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_1_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 671
+        width: 179
+        height: 239
+      alignment: 9
+      pivot: {x: 0.4972067, y: 0.0251046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad081a1d2d15edbb2adfa1fcf985322
+      internalID: 100005
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_1_2
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 671
+        width: 174
+        height: 235
+      alignment: 9
+      pivot: {x: 0.5057471, y: 0.0255319}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5a71a2ad805c9cb75260eff6e31ad7
+      internalID: 100006
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_1_3
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 671
+        width: 229
+        height: 204
+      alignment: 9
+      pivot: {x: 0.4803493, y: 0.0294118}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336489ab6f575b58a2d75d04a1affa73
+      internalID: 100007
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_2_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 363
+        width: 230
+        height: 223
+      alignment: 9
+      pivot: {x: 0.5043478, y: 0.0269058}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a13a21f96757089f23178a457f9406
+      internalID: 100008
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_2_1
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 359
+        width: 224
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5133929, y: 0.0260870}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d21243ddee5f31ba6000876120bb93
+      internalID: 100009
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_2_2
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 359
+        width: 224
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5089286, y: 0.0262009}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44022fba0b405ae9bc5428571dae4f0f
+      internalID: 100010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_2_3
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 360
+        width: 255
+        height: 191
+      alignment: 9
+      pivot: {x: 0.5176471, y: 0.0314136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e0dd5922cf573c8dbb69d69671e078
+      internalID: 100011
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_3_0
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 42
+        width: 152
+        height: 240
+      alignment: 9
+      pivot: {x: 0.4736842, y: 0.0250000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c6a9009bc2507ebb171134635d0c2e
+      internalID: 100012
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_3_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 45
+        width: 175
+        height: 237
+      alignment: 9
+      pivot: {x: 0.5142857, y: 0.0253165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0596cf242a4a5eb890f80c4509f2731a
+      internalID: 100013
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_3_2
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 45
+        width: 179
+        height: 233
+      alignment: 9
+      pivot: {x: 0.5139665, y: 0.0257511}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b67c7b951b51beb53d7f256096ff70
+      internalID: 100014
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vigia_3_3
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 43
+        width: 238
+        height: 202
+      alignment: 9
+      pivot: {x: 0.5126050, y: 0.0297030}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8725307ae7a35c8ab6f9fb496c5a2378
+      internalID: 100015
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vigia_0_0: 100000
+      Vigia_0_1: 100001
+      Vigia_0_2: 100002
+      Vigia_0_3: 100003
+      Vigia_1_0: 100004
+      Vigia_1_1: 100005
+      Vigia_1_2: 100006
+      Vigia_1_3: 100007
+      Vigia_2_0: 100008
+      Vigia_2_1: 100009
+      Vigia_2_2: 100010
+      Vigia_2_3: 100011
+      Vigia_3_0: 100012
+      Vigia_3_1: 100013
+      Vigia_3_2: 100014
+      Vigia_3_3: 100015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
