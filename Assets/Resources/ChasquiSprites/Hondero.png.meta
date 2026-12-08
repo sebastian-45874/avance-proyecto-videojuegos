@@ -1,0 +1,516 @@
+fileFormatVersion: 2
+guid: 76f2c7de4e6e53e4bd2e9e7ce397e36f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 100000
+    second: Hondero_0_0
+  - first:
+      213: 100001
+    second: Hondero_0_1
+  - first:
+      213: 100002
+    second: Hondero_0_2
+  - first:
+      213: 100003
+    second: Hondero_0_3
+  - first:
+      213: 100004
+    second: Hondero_1_0
+  - first:
+      213: 100005
+    second: Hondero_1_1
+  - first:
+      213: 100006
+    second: Hondero_1_2
+  - first:
+      213: 100007
+    second: Hondero_1_3
+  - first:
+      213: 100008
+    second: Hondero_2_0
+  - first:
+      213: 100009
+    second: Hondero_2_1
+  - first:
+      213: 100010
+    second: Hondero_2_2
+  - first:
+      213: 100011
+    second: Hondero_2_3
+  - first:
+      213: 100012
+    second: Hondero_3_0
+  - first:
+      213: 100013
+    second: Hondero_3_1
+  - first:
+      213: 100014
+    second: Hondero_3_2
+  - first:
+      213: 100015
+    second: Hondero_3_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 175
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hondero_0_0
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 968
+        width: 158
+        height: 251
+      alignment: 9
+      pivot: {x: 0.4113924, y: 0.0239044}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614156709f6f5a6187fdd91ecb535d8a
+      internalID: 100000
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_0_1
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 966
+        width: 155
+        height: 253
+      alignment: 9
+      pivot: {x: 0.4516129, y: 0.0237154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02f76fd11665261af54512f4738cb13
+      internalID: 100001
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_0_2
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 965
+        width: 155
+        height: 253
+      alignment: 9
+      pivot: {x: 0.4645161, y: 0.0237154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeae86f9ced57579576fbdfff679583
+      internalID: 100002
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_0_3
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 965
+        width: 238
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5546218, y: 0.0237154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b9d17fb342580386b828eeb03887cb
+      internalID: 100003
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_1_0
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 665
+        width: 138
+        height: 251
+      alignment: 9
+      pivot: {x: 0.4637681, y: 0.0239044}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77287d920495360a60eb1ebec4d74f6
+      internalID: 100004
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_1_1
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 666
+        width: 146
+        height: 250
+      alignment: 9
+      pivot: {x: 0.4794521, y: 0.0240000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9f382cffd05b1dacc8ed7d9746283c
+      internalID: 100005
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_1_2
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 665
+        width: 146
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5342466, y: 0.0240000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b72b062b92a59cfb0f8dd92440a584b
+      internalID: 100006
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_1_3
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 666
+        width: 266
+        height: 247
+      alignment: 9
+      pivot: {x: 0.5676692, y: 0.0242915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e004959d63b5b2ab505b70d6f48386d
+      internalID: 100007
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_2_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 367
+        width: 158
+        height: 247
+      alignment: 9
+      pivot: {x: 0.4936709, y: 0.0242915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda1b4cd0a305d2fb37ade98c4c86a42
+      internalID: 100008
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_2_1
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 362
+        width: 152
+        height: 251
+      alignment: 9
+      pivot: {x: 0.5131579, y: 0.0239044}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32705b67acef594fba9c49bd4f78be33
+      internalID: 100009
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_2_2
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 364
+        width: 158
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5126582, y: 0.0240964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ea8d785fba5f05af9ec257c75ac21d
+      internalID: 100010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_2_3
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 363
+        width: 254
+        height: 246
+      alignment: 9
+      pivot: {x: 0.5275591, y: 0.0243902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f820383858ef5353b769c8286b36c3a5
+      internalID: 100011
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_3_0
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 60
+        width: 141
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5035461, y: 0.0237154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588204539ec35cb48f624baf37bd5444
+      internalID: 100012
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_3_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 63
+        width: 151
+        height: 249
+      alignment: 9
+      pivot: {x: 0.4966887, y: 0.0240964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02dd4cae01625134a677bb44d366e200
+      internalID: 100013
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_3_2
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 62
+        width: 142
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5070423, y: 0.0240000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fafe092844b53b98c95799c0a54556e
+      internalID: 100014
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hondero_3_3
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 60
+        width: 248
+        height: 250
+      alignment: 9
+      pivot: {x: 0.5403226, y: 0.0240000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793cfda054dd5a56aae9156fe6fbfcd3
+      internalID: 100015
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hondero_0_0: 100000
+      Hondero_0_1: 100001
+      Hondero_0_2: 100002
+      Hondero_0_3: 100003
+      Hondero_1_0: 100004
+      Hondero_1_1: 100005
+      Hondero_1_2: 100006
+      Hondero_1_3: 100007
+      Hondero_2_0: 100008
+      Hondero_2_1: 100009
+      Hondero_2_2: 100010
+      Hondero_2_3: 100011
+      Hondero_3_0: 100012
+      Hondero_3_1: 100013
+      Hondero_3_2: 100014
+      Hondero_3_3: 100015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

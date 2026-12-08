@@ -1,0 +1,516 @@
+fileFormatVersion: 2
+guid: 955fe921d94450d1aab7fa5e1edf1720
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 100000
+    second: Chasqui_0_0
+  - first:
+      213: 100001
+    second: Chasqui_0_1
+  - first:
+      213: 100002
+    second: Chasqui_0_2
+  - first:
+      213: 100003
+    second: Chasqui_0_3
+  - first:
+      213: 100004
+    second: Chasqui_1_0
+  - first:
+      213: 100005
+    second: Chasqui_1_1
+  - first:
+      213: 100006
+    second: Chasqui_1_2
+  - first:
+      213: 100007
+    second: Chasqui_1_3
+  - first:
+      213: 100008
+    second: Chasqui_2_0
+  - first:
+      213: 100009
+    second: Chasqui_2_1
+  - first:
+      213: 100010
+    second: Chasqui_2_2
+  - first:
+      213: 100011
+    second: Chasqui_2_3
+  - first:
+      213: 100012
+    second: Chasqui_3_0
+  - first:
+      213: 100013
+    second: Chasqui_3_1
+  - first:
+      213: 100014
+    second: Chasqui_3_2
+  - first:
+      213: 100015
+    second: Chasqui_3_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 175
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chasqui_0_0
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 974
+        width: 142
+        height: 246
+      alignment: 9
+      pivot: {x: 0.4295775, y: 0.0243902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7d8ec2545d557ea5ee84fbb3377b71
+      internalID: 100000
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_0_1
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 972
+        width: 138
+        height: 248
+      alignment: 9
+      pivot: {x: 0.4130435, y: 0.0241935}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3785578944156bfb4eb527d67bcc9be
+      internalID: 100001
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_0_2
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 972
+        width: 140
+        height: 246
+      alignment: 9
+      pivot: {x: 0.4428571, y: 0.0243902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13684f0a6e951a19b9a324ba19169c3
+      internalID: 100002
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_0_3
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 963
+        width: 152
+        height: 250
+      alignment: 9
+      pivot: {x: 0.4473684, y: 0.0760000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314aad6ddf6256b5a72e9be503111666
+      internalID: 100003
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_1_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 664
+        width: 144
+        height: 241
+      alignment: 9
+      pivot: {x: 0.4583333, y: 0.0248963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc820a99296568885e9943ad4f6f318
+      internalID: 100004
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_1_1
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 664
+        width: 144
+        height: 241
+      alignment: 9
+      pivot: {x: 0.4652778, y: 0.0248963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37bb78c7d35033bfd186014f2379cc
+      internalID: 100005
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_1_2
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 663
+        width: 139
+        height: 240
+      alignment: 9
+      pivot: {x: 0.4676259, y: 0.0250000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8c0b8762d85913af061f0aafcade6f
+      internalID: 100006
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_1_3
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 665
+        width: 264
+        height: 233
+      alignment: 9
+      pivot: {x: 0.3030303, y: 0.0257511}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53ee1270de85802959239a8c57b714a
+      internalID: 100007
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_2_0
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 349
+        width: 133
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4135338, y: 0.0246914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1e992a09725a3f932fc680ed2b9452
+      internalID: 100008
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_2_1
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 347
+        width: 131
+        height: 245
+      alignment: 9
+      pivot: {x: 0.3969466, y: 0.0244898}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217fbe784f0e5fcb84384e39f06d2365
+      internalID: 100009
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_2_2
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 347
+        width: 141
+        height: 243
+      alignment: 9
+      pivot: {x: 0.4255319, y: 0.0246914}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77260978e6ca5b2eb57e5eaea13f1a19
+      internalID: 100010
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_2_3
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 347
+        width: 190
+        height: 239
+      alignment: 9
+      pivot: {x: 0.4263158, y: 0.0251046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef340d2f8a2d55e3b3204e32d04efd18
+      internalID: 100011
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_3_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 36
+        width: 140
+        height: 240
+      alignment: 9
+      pivot: {x: 0.4857143, y: 0.0250000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14996cd309e52f3a6fa0b5ac33e2456
+      internalID: 100012
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_3_1
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 36
+        width: 138
+        height: 241
+      alignment: 9
+      pivot: {x: 0.5072464, y: 0.0248963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d26b83efacb5dbf8f4015696ec6bf38
+      internalID: 100013
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_3_2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 36
+        width: 141
+        height: 241
+      alignment: 9
+      pivot: {x: 0.5106383, y: 0.0248963}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441012fabd345c3490e1e61d900089a0
+      internalID: 100014
+      vertices: []
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chasqui_3_3
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 35
+        width: 248
+        height: 236
+      alignment: 9
+      pivot: {x: 0.5564516, y: 0.0254237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7057bfd7cb5ad49f4c13b7afdb7fa2
+      internalID: 100015
+      vertices: []
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chasqui_0_0: 100000
+      Chasqui_0_1: 100001
+      Chasqui_0_2: 100002
+      Chasqui_0_3: 100003
+      Chasqui_1_0: 100004
+      Chasqui_1_1: 100005
+      Chasqui_1_2: 100006
+      Chasqui_1_3: 100007
+      Chasqui_2_0: 100008
+      Chasqui_2_1: 100009
+      Chasqui_2_2: 100010
+      Chasqui_2_3: 100011
+      Chasqui_3_0: 100012
+      Chasqui_3_1: 100013
+      Chasqui_3_2: 100014
+      Chasqui_3_3: 100015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
